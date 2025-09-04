@@ -78,7 +78,7 @@ jobs:
           path: dist
 
       - name: Upload to TestPyPi
-        uses: pypa/gh-action-pypi-publish@v1.9.0
+        uses: pypa/gh-action-pypi-publish@v1.13.0
         with:
         # DEPRECATED with Trusted Publishers now being required by PyPi
         #  user: __token__
@@ -113,7 +113,7 @@ jobs:
           merge-multiple: true
           path: dist
 
-      - uses: pypa/gh-action-pypi-publish@v1.9.0
+      - uses: pypa/gh-action-pypi-publish@v1.13.0
         # DEPRECATED with Trusted Publishers now being required by PyPi
         #with:
         #  user: __token__
